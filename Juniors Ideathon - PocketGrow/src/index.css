@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Nunito', system-ui, sans-serif;
+    color: #25352F;
+    background-color: #FFF9EE;
+    overflow-x: clip;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, ::before, ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* PocketGrow Buttons */
+  .btn-forest {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl font-black text-white bg-forest hover:bg-forest-dark active:scale-[0.98] shadow-md shadow-forest/15 hover:shadow-forest/25 transition-all cursor-pointer;
+  }
+
+  .btn-purple {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl font-black text-white bg-purple hover:bg-purple-dark active:scale-[0.98] shadow-md shadow-purple/15 hover:shadow-purple/25 transition-all cursor-pointer;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl font-bold text-text-main bg-white hover:bg-cream-dark border border-border-base active:scale-[0.98] shadow-xs transition-all cursor-pointer;
+  }
+
+  .btn-mint {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-black text-forest bg-mint hover:bg-mint/80 border border-mint-border active:scale-[0.98] transition-all cursor-pointer;
+  }
+
+  .btn-yellow {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-black text-text-main bg-yellow hover:bg-yellow-dark/90 active:scale-[0.98] transition-all cursor-pointer shadow-xs;
+  }
+
+  /* Cards */
+  .card-base {
+    @apply bg-white rounded-3xl p-5 sm:p-6 border border-border-base shadow-card hover:shadow-card-hover transition-all;
+  }
+
+  .card-cream {
+    @apply bg-cream-light rounded-3xl p-5 sm:p-6 border border-border-base shadow-card transition-all;
+  }
+
+  /* Badges & Chips */
+  .chip-tag {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-black tracking-tight;
+  }
+}
+
+/* Custom friendly scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF9EE;
+}
+::-webkit-scrollbar-thumb {
+  background: #D1DDD1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #718078;
+}
