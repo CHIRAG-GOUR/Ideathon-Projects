@@ -10,3 +10,7 @@ firebase-debug.log
 firestore-debug.log
 ui-debug.log
 test-results/
+
+# Production settings (Gemini Sentinel token) never go in git
+.env.production
+.env*.local
