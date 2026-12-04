@@ -4,7 +4,8 @@ const nextConfig = {
   poweredByHeader: false,
   images: { unoptimized: true },
   // onnxruntime-web / firebase-admin must not be bundled into server code paths they don't belong to.
-  experimental: { serverComponentsExternalPackages: ['firebase-admin', 'nodemailer'] },
+  // instrumentationHook loads src/instrumentation.ts, which routes Gemini calls through Gemini Sentinel.
+  experimental: { serverComponentsExternalPackages: ['firebase-admin', 'nodemailer'], instrumentationHook: true },
   // ORT's runtime files are served from /ort (wasmPaths), so webpack must not re-emit its self-referencing .mjs.
   webpack(config) {
     config.module.rules.push({ test: /onnxruntime-web[\\/]dist[\\/].*\.mjs$/, parser: { url: false } });

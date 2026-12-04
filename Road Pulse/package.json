@@ -14,8 +14,11 @@
     "firebase:setup": "npx -y firebase-tools@latest firestore:databases:create roadpulse --location=asia-south1 --project ideathon-projects && npx -y firebase-tools@latest hosting:sites:create roadpulse-ideathon --project ideathon-projects",
     "deploy": "node scripts/fetch-model.mjs && npx -y firebase-tools@latest experiments:enable webframeworks && npx -y firebase-tools@latest deploy --only hosting:roadpulse-ideathon,firestore:roadpulse,storage:roadpulse --project ideathon-projects"
   },
-  "engines": { "node": "20" },
+  "engines": {
+    "node": "20"
+  },
   "dependencies": {
+    "@skillizee/sentinel": "file:vendor/skillizee-sentinel-0.3.2.tgz",
     "clsx": "^2.1.1",
     "firebase": "^11.10.0",
     "firebase-admin": "^13.4.0",
