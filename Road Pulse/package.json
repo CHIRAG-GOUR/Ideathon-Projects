@@ -15,7 +15,7 @@
     "deploy": "node scripts/fetch-model.mjs && npx -y firebase-tools@latest experiments:enable webframeworks && npx -y firebase-tools@latest deploy --only hosting:roadpulse-ideathon,firestore:roadpulse,storage:roadpulse --project ideathon-projects"
   },
   "engines": {
-    "node": "20"
+    "node": "22"
   },
   "dependencies": {
     "@skillizee/sentinel": "file:vendor/skillizee-sentinel-0.3.2.tgz",
