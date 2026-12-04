@@ -10,9 +10,6 @@
     ],
     "frameworksBackend": {
       "region": "asia-south1",
-      "secrets": [
-        "GEMINI_API_KEY"
-      ],
       "maxInstances": 3
     }
   },
