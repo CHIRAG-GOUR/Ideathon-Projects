@@ -12,3 +12,7 @@ ui-debug.log
 test-results/
 .agents/
 skills/
+
+# Production settings (Gemini Sentinel token) never go in git
+.env.production
+.env*.local
