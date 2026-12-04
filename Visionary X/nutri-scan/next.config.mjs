@@ -3,6 +3,8 @@ const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   images: { unoptimized: true },
+  // Loads src/instrumentation.ts, which routes Gemini calls through Gemini Sentinel.
+  experimental: { instrumentationHook: true },
   async headers() {
     return [
       {
