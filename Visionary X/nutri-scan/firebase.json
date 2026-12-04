@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "nutri-scan-ideathon",
+    "site": "visionary-x-ideathon",
     "source": ".",
     "ignore": [
       "firebase.json",
